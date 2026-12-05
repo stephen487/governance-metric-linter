@@ -2,6 +2,12 @@
 
 Licence: MIT (see LICENSE).
 
+**Cloned it? Please [open an issue](https://github.com/stephen487/governance-metric-linter/issues/new) saying what you hoped it would do.** One line is enough.
+
+The two people we found asking this kind of question themselves, from a later search (28 Nov 2026, 2 matches out of about 130 relevant threads read on GitHub, Stack Exchange and Hacker News):
+- https://datascience.stackexchange.com/questions/118192/fairness-metrics-in-the-test-set-when-wrong-distribution
+- https://stats.stackexchange.com/questions/646520/how-to-test-the-difference-between-two-adverse-impact-ratios
+
 ## Try it in 10 seconds
 
 From the kit root, with Python 3:
